@@ -1,6 +1,7 @@
 # Reto 1 de leet code twoSum
 
 class Solution(object):
+
     def twoSum(self, nums, target):
         """
         n**2
